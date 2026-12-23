@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title">
+<title id="title">Minikano / kanoqwq</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101925"/><stop offset="1" stop-color="#161225"/></linearGradient><linearGradient id="accent"><stop stop-color="#35dfc7"/><stop offset="1" stop-color="#a18aff"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="218" rx="18" fill="url(#bg)" stroke="#2c3548"/>
+<g fill="none" stroke="#8393b3" stroke-opacity=".12"><circle cx="1100" cy="95" r="125"/><circle cx="1100" cy="95" r="87"/><circle cx="1100" cy="95" r="49"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="55" y="98" font-size="58" font-weight="750" letter-spacing="-2" fill="#edf3fc">Minikano<tspan fill="#35dfc7">.</tspan></text><text x="58" y="132" font-size="16" fill="#9aaac1">@kanoqwq</text><text x="58" y="181" font-size="12" letter-spacing="3" fill="#acb7ca">ANDROID / UFI TOOLS / OPENWRT</text><text x="1085" y="125" text-anchor="middle" font-family="Consolas,monospace" font-size="42" fill="#9d8af0">&lt;/&gt;</text></g>
+<rect x="58" y="149" width="62" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
